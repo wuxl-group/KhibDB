@@ -1,0 +1,40 @@
+KhibDB and TransKhib Non-Commercial Research License
+
+All rights reserved by the respective rights holders.
+
+Scope
+
+This license covers the TransKhib checkpoint in Model/TransKhib_seed2026.pt
+and the accompanying project documentation. DATA_LICENSE.md governs the
+training data. These terms cover only rights the licensors may grant.
+
+Permitted uses
+
+The rights holders grant recipients who have lawful access a limited,
+non-exclusive, non-transferable, royalty-free license to download and use
+the checkpoint for non-commercial scientific research. Permitted activities
+include running predictions, independently evaluating the model, comparing
+its predictions with other methods, and reporting research findings and
+aggregate evaluation metrics. Recipients may make the working copies needed
+for those activities and must retain the applicable notices.
+
+Restrictions
+
+The following activities require separate, prior written permission from
+the relevant rights holders:
+
+- Using the checkpoint, its parameters or its outputs to train, retrain,
+  fine-tune, distill or otherwise fit any model, including a substitute model.
+- Using the materials for commercial purposes, including incorporation into
+  a commercial product or paid service.
+- Sharing, redistributing, sublicensing or publicly hosting the materials,
+  in whole or in part, including copies in other formats, or providing a
+  hosted prediction service using the checkpoint.
+
+Requests for additional permissions may be directed to the KhibDB maintainers
+through the contact information on the KhibDB website.
+
+These terms are subject to applicable law and the platform rights required
+by GitHub's Terms of Service. They do not restrict rights that cannot be
+limited by agreement. The materials are provided as is, without warranty,
+to the extent permitted by law.
